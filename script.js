@@ -12,14 +12,14 @@
 
             var category = "";
             if(bmi < 18.5){
-                category = "Underweight";
+                category = "Weightless";
             }
 
             else if(bmi >= 18.5 && bmi <= 24.9){
-                category = "Normal";
+                category = "Normal BMI";
             }
             else if(bmi >= 25 && bmi <= 29.9){
-                category = "Overweight";
+                category = "Overweight BMI";
             }
             else{
                 category = "Obese";
